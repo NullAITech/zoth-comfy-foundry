@@ -136,6 +136,6 @@ Key paths: key file `~/.config/zoth/comfy.env` (`chmod 600`) · key env vars `CO
 
 ## License
 
-MIT — Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform ([nullai.tech](https://nullai.tech) · [1nc0gn30/zoth-comfy-foundry](https://github.com/1nc0gn30/zoth-comfy-foundry))
+MIT — Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform ([nullai.tech](https://nullai.tech) · [1nc0gn30/zoth-comfy-foundry](https://github.com/NullAITech/zoth-comfy-foundry))
 
 ☕ [Buy Us a Coffee](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • ◎ Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
